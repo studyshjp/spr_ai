@@ -1,0 +1,12 @@
+server:10000
+port:9000
+
+spring:
+application:
+name: spring-ai-travel
+ai:
+openai:
+base-url: http://localhost:1234/v1
+api-key: lm-studio
+chat:
+model: gemma-4-e2b-it 
